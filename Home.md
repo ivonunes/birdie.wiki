@@ -1,1 +1,1 @@
-Welcome to the birdie wiki!
+Welcome to the Birdie wiki!
