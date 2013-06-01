@@ -14,3 +14,7 @@ libwebkitgtk-3.0-dev
 libsqlite3-dev
 libxtst-dev
 libpurple-dev
+
+### Optional (Ubuntu)
+
+libunity-dev
