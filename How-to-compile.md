@@ -1,9 +1,9 @@
-# Dependencies (Ubuntu)
+### Dependencies (Ubuntu)
 
 cmake
 valac
 libgtk-3-dev
-libgranite-dev (?)
+libgranite-dev(?)
 librest-dev
 libjson-glib-dev
 libnotify-dev
