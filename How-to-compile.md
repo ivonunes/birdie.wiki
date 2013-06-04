@@ -18,3 +18,4 @@ libpurple-dev
 ### Optional (Ubuntu)
 
 libunity-dev
+libgirepository1.0-dev
