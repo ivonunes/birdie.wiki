@@ -19,3 +19,4 @@ libpurple-dev
 
 libunity-dev
 libgirepository1.0-dev
+libmessaging-menu-dev
