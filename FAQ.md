@@ -12,6 +12,6 @@ Yes, Birdie can help you. By default, Birdie will only notify you about direct m
 ## Birdie is awesome! Can I help?
 Yes, we'll appreciate it. [Translating](http://www.transifex.com/projects/p/birdie/), providing [patches](http://github.com/birdieapp/birdie/pulls), reporting [bugs](http://github.com/birdieapp/birdie/issues). [Donations](http://birdieapp.github.io/donate.html) will definitely help us to invest our time in making Birdie a better application.
 ## Why Birdie?
-Birdie is the term for scoring 1-under par on any individual golf hole. And it's also an awesome twitter desktop GNU/Linux client. It's not an Ace or an Albatross. Just a cute name for a bird.
+Birdie is the term for scoring 1-under par on any individual golf hole. And it's also an awesome twitter desktop GNU/Linux client. It's not an Ace or an Albatross. Just a cute name for a little bird.
 ## Can I follow you on Twitter?
 No.
