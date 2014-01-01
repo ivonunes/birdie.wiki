@@ -1,2 +1,2 @@
 # Can I start up Birdie minimized on my system tray?
-Yes, why not? - we use it that way all the time - Birdie has some nice arguments you can make use of. Try 'birdie -s' or 'birdie --star-hidden'.
+Yes, why not? - we use it that way all the time - Birdie has some nice arguments you can make use of. Try 'birdie -s' or 'birdie --start-hidden'.
