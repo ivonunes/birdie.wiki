@@ -10,4 +10,4 @@ Yes, you can. Why would you not? Use the keyboard. Spacebar key will help you.
 ## Birdie is awesome! Can I help?
 Yes, we'll appreciate it. [Translating](https://www.transifex.com/projects/p/birdie/), providing [patches](https://github.com/birdieapp/birdie/pulls). [Donations](http://birdieapp.github.io/donate.html) will definitely help us to invest our time in making Birdie better.
 ## Why Birdie?
-Birdie is the term for scoring 1-under par on any individual golf hole. And it's also an awesome twitter desktop linux client. It's not an Ace or an Albatross. Just a cute name for a bird.
+Birdie is the term for scoring 1-under par on any individual golf hole. And it's also an awesome twitter desktop GNU/Linux client. It's not an Ace or an Albatross. Just a cute name for a bird.
