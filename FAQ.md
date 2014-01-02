@@ -17,3 +17,5 @@ Yes, we'll appreciate your help. Birdie is developed by volunteers and made free
 Birdie is the term for scoring 1-under par on any individual golf hole. And it's also an awesome twitter desktop GNU/Linux client. It's not an Ace or an Albatross. Just a cute name for a little bird.
 ## Can I follow you on Twitter?
 No.
+
+[![Analytics](https://ga-beacon.appspot.com/UA-46805950-1/birdie/faq)](https://github.com/igrigorik/ga-beacon)
