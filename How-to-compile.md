@@ -13,3 +13,5 @@ sudo apt-get install libunity-dev libmessaging-menu-dev libgirepository1.0-dev l
 
 ### Optional (elementary OS)
 sudo apt-get install libgranite-dev
+
+[![Analytics](https://ga-beacon.appspot.com/UA-46805950-1/birdie/compile)](https://github.com/igrigorik/ga-beacon)
